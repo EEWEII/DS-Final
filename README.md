@@ -4,7 +4,7 @@ A 3-node cluster on AWS Learner Lab (SLURM + Nextflow + GlusterFS) that builds a
 
 ![M17 color mosaic](results-1deg/M17_color_small.png)
 
-**Start here → [BUILD_GUIDE.md](BUILD_GUIDE.md)** — the step-by-step guide to rebuild the whole project from zero.
+**Start here → [BUILD_GUIDE.md](BUILD_GUIDE.md)** — the step-by-step guide to rebuild the whole project from zero. 中文版：[BUILD_GUIDE.zh-CN.md](BUILD_GUIDE.zh-CN.md)
 
 | Folder | Content |
 |---|---|

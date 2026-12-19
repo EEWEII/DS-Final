@@ -1,5 +1,7 @@
 # Distributed Montage Mosaic on AWS — Build Guide
 
+**English** | [中文](BUILD_GUIDE.zh-CN.md)
+
 **Stack:** SLURM (scheduling) · Nextflow (workflow) · GlusterFS (shared storage) · Montage (astronomy image mosaicking)
 **Platform:** AWS Learner Lab, 3 × EC2 (Ubuntu 24.04)
 **Result:** a seamless, three-color infrared mosaic of the Omega Nebula (M17), computed across a 2-worker cluster.
@@ -510,13 +512,13 @@ The project lives in `/shared/montage-nf`:
 montage-nf/
 ├── main.nf               the workflow (9 processes)
 ├── nextflow.config       SLURM executor + trace/report/timeline/dag
-└── bin/                  helper scripts — Nextflow puts this folder on every task's PATH
-    ├── make_hdr.sh       builds the canvas header (center, size, 1"/pixel)
-    ├── fetch_2mass.sh    downloads one band from IRSA (parallel, verified, retried)
-    ├── split_table.sh    splits a Montage table into N chunks (keeps the header)
-    ├── concat_tables.sh  merges chunk tables back into one
-    └── bg_chunk.sh       background-corrects one chunk of images with mBackground
-experiments/              optional scaling experiments (Step 8)
+├── bin/                  helper scripts — Nextflow puts this folder on every task's PATH
+│   ├── make_hdr.sh       builds the canvas header (center, size, 1"/pixel)
+│   ├── fetch_2mass.sh    downloads one band from IRSA (parallel, verified, retried)
+│   ├── split_table.sh    splits a Montage table into N chunks (keeps the header)
+│   ├── concat_tables.sh  merges chunk tables back into one
+│   └── bg_chunk.sh       background-corrects one chunk of images with mBackground
+└── experiments/          optional scaling experiments (Step 8)
     ├── run_all.sh        runs the pipeline 4 times with different settings
     └── analyze.py        turns the trace files into a comparison table
 ```
