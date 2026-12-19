@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="540" viewBox="0 0 900 540" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#444"/>
+    </marker>
+  </defs>
+  <rect width="900" height="540" fill="#FFFFFF"/>
+
+  <!-- laptop -->
+  <rect x="350" y="16" width="200" height="54" rx="8" fill="#F1EFE8" stroke="#5F5E5A"/>
+  <text x="450" y="38" text-anchor="middle" font-size="15" font-weight="600" fill="#2C2C2A">Your laptop</text>
+  <text x="450" y="58" text-anchor="middle" font-size="12" fill="#5F5E5A">SSH with labsuser.pem</text>
+  <line x1="450" y1="70" x2="450" y2="106" stroke="#444" stroke-width="1.5" marker-end="url(#ah)"/>
+
+  <!-- VPC -->
+  <rect x="30" y="110" width="840" height="410" rx="16" fill="#F8F8F6" stroke="#888780" stroke-dasharray="6 4"/>
+  <text x="50" y="136" font-size="14" font-weight="600" fill="#444441">AWS VPC (us-east-1) · security group ds-cluster-sg</text>
+
+  <!-- dispatch route -->
+  <text x="560" y="141" font-size="12" fill="#5F5E5A">SLURM dispatches tasks to workers</text>
+  <path d="M175 160 V150 H725 V158" fill="none" stroke="#534AB7" stroke-width="1.5" marker-end="url(#ah)"/>
+  <line x1="450" y1="150" x2="450" y2="158" stroke="#534AB7" stroke-width="1.5" marker-end="url(#ah)"/>
+
+  <!-- head -->
+  <rect x="60" y="162" width="230" height="228" rx="12" fill="#EEEDFE" stroke="#534AB7"/>
+  <text x="175" y="190" text-anchor="middle" font-size="16" font-weight="600" fill="#26215C">head</text>
+  <text x="175" y="209" text-anchor="middle" font-size="12" fill="#534AB7">scheduler · t3.medium</text>
+  <rect x="80" y="226" width="190" height="36" rx="6" fill="#FFFFFF" stroke="#7F77DD"/>
+  <text x="175" y="249" text-anchor="middle" font-size="13" fill="#26215C">slurmctld</text>
+  <rect x="80" y="272" width="190" height="36" rx="6" fill="#FFFFFF" stroke="#7F77DD"/>
+  <text x="175" y="295" text-anchor="middle" font-size="13" fill="#26215C">Nextflow</text>
+
+  <!-- worker1 -->
+  <rect x="335" y="162" width="230" height="228" rx="12" fill="#E1F5EE" stroke="#0F6E56"/>
+  <text x="450" y="190" text-anchor="middle" font-size="16" font-weight="600" fill="#04342C">worker1</text>
+  <text x="450" y="209" text-anchor="middle" font-size="12" fill="#0F6E56">compute · 2 vCPU</text>
+  <rect x="355" y="226" width="190" height="36" rx="6" fill="#FFFFFF" stroke="#1D9E75"/>
+  <text x="450" y="249" text-anchor="middle" font-size="13" fill="#04342C">slurmd</text>
+  <rect x="355" y="272" width="190" height="36" rx="6" fill="#FFFFFF" stroke="#1D9E75"/>
+  <text x="450" y="295" text-anchor="middle" font-size="13" fill="#04342C">Montage tasks</text>
+
+  <!-- worker2 -->
+  <rect x="610" y="162" width="230" height="228" rx="12" fill="#E1F5EE" stroke="#0F6E56"/>
+  <text x="725" y="190" text-anchor="middle" font-size="16" font-weight="600" fill="#04342C">worker2</text>
+  <text x="725" y="209" text-anchor="middle" font-size="12" fill="#0F6E56">compute · 2 vCPU</text>
+  <rect x="630" y="226" width="190" height="36" rx="6" fill="#FFFFFF" stroke="#1D9E75"/>
+  <text x="725" y="249" text-anchor="middle" font-size="13" fill="#04342C">slurmd</text>
+  <rect x="630" y="272" width="190" height="36" rx="6" fill="#FFFFFF" stroke="#1D9E75"/>
+  <text x="725" y="295" text-anchor="middle" font-size="13" fill="#04342C">Montage tasks</text>
+
+  <!-- bricks -->
+  <rect x="80" y="338" width="190" height="36" rx="6" fill="#FAEEDA" stroke="#854F0B"/>
+  <text x="175" y="361" text-anchor="middle" font-size="13" fill="#412402">Gluster brick</text>
+  <rect x="355" y="338" width="190" height="36" rx="6" fill="#FAEEDA" stroke="#854F0B"/>
+  <text x="450" y="361" text-anchor="middle" font-size="13" fill="#412402">Gluster brick</text>
+  <rect x="630" y="338" width="190" height="36" rx="6" fill="#FAEEDA" stroke="#854F0B"/>
+  <text x="725" y="361" text-anchor="middle" font-size="13" fill="#412402">Gluster brick</text>
+
+  <line x1="175" y1="390" x2="175" y2="438" stroke="#854F0B" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <line x1="450" y1="390" x2="450" y2="438" stroke="#854F0B" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <line x1="725" y1="390" x2="725" y2="438" stroke="#854F0B" stroke-width="1.5" stroke-dasharray="4 3"/>
+
+  <!-- volume -->
+  <rect x="60" y="438" width="780" height="60" rx="10" fill="#FAEEDA" stroke="#854F0B" stroke-width="1.5"/>
+  <text x="450" y="463" text-anchor="middle" font-size="15" font-weight="600" fill="#412402">GlusterFS volume gv0 · replica 3</text>
+  <text x="450" y="484" text-anchor="middle" font-size="12" fill="#633806">mounted at /shared on every node — Nextflow work dir, data and results live here</text>
+</svg>

@@ -1,0 +1,9 @@
+# Superseded results: early 0.2° test (incomplete download, old poster version)
+results-0.2/
+
+# Old previews from the run before the Python poster step was removed
+results-1deg/preview_*.jpg
+
+# Nextflow runtime files (if the pipeline is ever run from this folder)
+.nextflow*
+work/

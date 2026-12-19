@@ -1,0 +1,14 @@
+nohup: ignoring input
+=== 09:59:50 start w2_c4 (nchunks=4)
+=== 10:03:23 done  w2_c4
+=== 10:03:23 start w2_c1 (nchunks=1)
+=== 10:06:33 done  w2_c1
+=== 10:06:33 start w2_c12 (nchunks=12)
+=== 10:10:54 done  w2_c12
+=== 10:10:54 start w1_c4 (nchunks=4)
+=== 10:15:51 done  w1_c4
+experiment   tasks  total(s)  compute(s)  cpu_sum(s)  parallel   hosts
+w2_c4           54       187         145         364      1.95   worker1=30 worker2=24
+w1_c4           54       272         235         332      1.22   worker1=54
+w2_c1           27       167         130         309      1.84   worker1=16 worker2=11
+w2_c12         126       237         195         374      1.58   worker1=63 worker2=63
